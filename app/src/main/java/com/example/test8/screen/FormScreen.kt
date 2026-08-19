@@ -277,7 +277,7 @@ fun FormScreen (
                         safety = safety
                     )
                     BookingData.addData(new)
-                    navController.navigate("list")
+                    navController.navigate("detail/${new.id}")
                 }},
                     enabled = name.isNotBlank() && ic.isNotBlank() && email.isNotBlank() && phone.isNotBlank()) {
                     Text("Confirm Booking")
